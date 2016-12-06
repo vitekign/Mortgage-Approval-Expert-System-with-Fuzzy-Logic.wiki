@@ -110,5 +110,18 @@ LTV ratio = ([market value of the house] - [downpayment]) / [market value of the
 
 After calculating DTI and LTV, the system uses fuzzy logic to calculate the OVERALL OUTLOOK points, which are applied to every eventual decision. I did it, in order to simplify the job of my knowledge expert, instead of doing 81 cases at each sub-branch, he only needed to fill out  27 possibilities. Diagram 2.1, 2.2, and 2.3 show how I made a range of fuzzy inputs. After conversion, the fuzzy logic does its job and produces a crisp value based on the diagram 2.4. After getting a crisp value of OVERALL OUTLOOK points, I run them again through the 'fuzzy set definition' for OUTLOOK. Doing this, I associate a crisp value with an appropriate parameter: NNNN | NNN | NN | N | A | P | PP | PPP | PPPP. I do this process in order to be able to use my crisp value later, in fuzzy logic, which decides the approval status and mortgage rate in each sub-tree.
 
-1.1 Process of calculating the OVERALL OUTLOOK points. 
- 
+#1.1 Process of calculating the OVERALL OUTLOOK points. 
+![outlook_fuzzy](https://cloud.githubusercontent.com/assets/3220686/20918786/8d910df6-bb4d-11e6-86d7-7c7a93187567.png)
+
+#2.1 Credit Score Fuzzy Set
+
+ 2.2 DTI [debt to income] Fuzzy Set 
+
+ 2.3 LTV [loan to value] Fuzzy Set
+
+ 2.4 Overall Outlook [loan to value]
+
+2.5 How long ago the last bankruptcy happened Fuzzy Set. 
+
+1.2 The process of decision making  
+      for bankruptcy chapter 7/13 sub-tree. 
