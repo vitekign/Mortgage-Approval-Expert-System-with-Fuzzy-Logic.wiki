@@ -114,10 +114,10 @@ After calculating DTI and LTV, the system uses fuzzy logic to calculate the OVER
 ![outlook_fuzzy](https://cloud.githubusercontent.com/assets/3220686/20918786/8d910df6-bb4d-11e6-86d7-7c7a93187567.png)
 
 ##2.1 Credit Score Fuzzy Set
-![credit_score_jpeg](https://cloud.githubusercontent.com/assets/3220686/20918872/fffa7d14-bb4d-11e6-8093-ca11830d1880.jpg)
+<img width="400" src="https://cloud.githubusercontent.com/assets/3220686/20918872/fffa7d14-bb4d-11e6-8093-ca11830d1880.jpg">
 
 ##2.2 DTI [debt to income] Fuzzy Set 
-![debt_to_income width="50"](https://cloud.githubusercontent.com/assets/3220686/20918890/11a182a6-bb4e-11e6-85e1-6214a93e2ae0.png)
+<img width="400" src="https://cloud.githubusercontent.com/assets/3220686/20918890/11a182a6-bb4e-11e6-85e1-6214a93e2ae0.png>
 
 ##2.3 LTV [loan to value] Fuzzy Set
 ![loan_to_value](https://cloud.githubusercontent.com/assets/3220686/20918899/1d9527e8-bb4e-11e6-978f-df40ed887061.png)
@@ -171,4 +171,3 @@ If the application is denied, then the system informs the applicant without show
 
 ##Scenario 3.4
 <img width="908" alt="scenario_4" src="https://cloud.githubusercontent.com/assets/3220686/20919043/b8c26c62-bb4e-11e6-9962-e240c1525b45.png">
-
