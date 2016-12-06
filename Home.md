@@ -1,3 +1,114 @@
 Welcome to the Expert-System-with-Fuzzy-Logic wiki!
 
-![flow_chart](https://cloud.githubusercontent.com/assets/3220686/20918081/0f37432e-bb4a-11e6-9921-950d5fc3010b.png)
+# Mortgage Approval and Rate Generator Expert System 
+
+### Introduction and Background
+
+With the rise of the intelligent systems, more and more tasks are being delegated to machines. The mortgage industry is not an exception. All mortgage applicants are processed through software systems, which decide the eventual rate and approval status. Such systems are called "mortgage underwriters", and are used overwhelmingly in the mortgage industry. However, some cases, which fall between strong approval and strong disapproval are passed to loan officers. The loan officers try to collect more information, with regards to each specific case. After all additional information is collected and analyzed, they decide whether to approve or not. Usually, such decisions are hugely influenced by intuition and experience of the loan officers. 
+	
+#The main purpose of this project falls into two main categories: 
+1.Knowledge Engineering
+
+The initial step was to choose a topic and find a knowledge expert. In the beginning, I wanted to go with some problems in healthcare; however, I could not find the topic which would take crisp input and produce crisp output. Since my sister's husband is a loan officer, I instead decided to do a "mortgage underwriter" expert system. Taking into consideration the fact that I did not have any clue over mortgage approval's fundamentals, it was a big task for me to understand how the process of decision making is done and which applicant's information is necessary for the whole system to work. 
+
+2.Mortgage Underwriter Expert System.
+
+The second step was to take all acquired knowledge concerning the mortgage industry and convert it into an expert system. The main purpose of Mortgage Underwriter Expert System is to collect all necessary information from an applicant and decide whether to approve or disapprove his/her application. If the system decides that the applicant's case is approved, then the system also calculates the appropriate mortgage rate. The necessary applicant's information is the following: credit card score, recurring monthly debt (everything is included - student loans, etc.), gross monthly income (income before taxes), the appraised/market value of the house and the amount of the downpayment. All follow-up questions are asked based on the answers given in the above questions. 
+
+##Knowledge Engineering
+
+Without thorough, complete and precise information it is impossible to build an expert system. So, the first step was to contact my expert engineer trying to explain what I am trying to build. The engineer, for this project, was Seth Robinson, currently working as a loan officer. During our first talk, he explained to me the life cycle of mortgage decision making. The first step is to collect information and pass it through a mortgage underwriter. If the mortgage underwriter gives a positive yes or no, then no additional human help is needed to finalize the deal. However, in some cases, the mortgage underwriter cannot decide whether to approve or not. In such cases, the applications are passed to loan officers for the final consideration and decision. 
+
+After being able to see the big picture, we moved towards constructing a flowchart of the whole process. We quickly figured out that the most significant data which can profoundly change the flow of a decision tree is an applicant's credit score. The lowest range of score is between 450 and up to 640. If the applicant falls in this range then it indicates one of the following cases:
+
+1. The applicant has a history of bankruptcies. 
+
+	There are two types of bankruptcies: chapter 7 and chapter 13.  		
+	Neither of them is fatal; however, more information is needed in each case. At this 
+	point the applicant must answer how long ago his/her bankruptcies took place. If 
+	they occurred during the last two years, then the system automatically blocks such an	
+	application. However, if it happened more than 2 years ago, the system must employ 
+	the fuzzy logic and decide whether to approve or not.  
+
+2. The applicant has a history of making late payments. 
+       
+        1.   30 to 60 day late payments 
+		If the applicant falls in this case then he needs to answer how many times 
+		he/she has been late with this type of late payments. 
+		It it is more than four times, then it is an automatic denial. 
+		It he/she has been late four or less times, then the fuzzy logic needs to be 
+		employed. Also, extenuating circumstances such as family issues 
+		must be considered towards a more positive overall outlook.  
+
+	2.   60 to 90 day late payments 
+		This case overall is considered to be worse than the previous one. 
+		If the applicant has acquired more than two records of this type of 
+		late payments, then it is an automatic denial. 
+		If, the applicant has only one or two records of this type of late 
+		payments, then the fuzzy logic must be utilized. Also, 
+		extenuating circumstances such as family issues must be 
+		considered towards a more positive overall outlook. 
+
+	3.   90 and more day late payments 
+        	If the applicant has acquired any of this type of late payments 
+		then it means an automatic denial. 
+
+
+3. The applicant has collection accounts. 
+
+	1. Medical Collection Accounts. 
+
+		Medical Collection Accounts usually appear due to often mistakes of insurance
+		companies. Due to various mix-ups, sometimes, insurance companies end 
+		up not paying their customers' medical bills. If the applicant know about their 
+		existence and taking all necessary steps to resolve the issue, then it is not 
+		a big deal, and usually does not introduce negative overall outlook. In such 
+		cases, the fuzzy logic needs to be incorporated and the final decision to be 
+		considered based on another information. 
+		However, if the application does not know about their existence and is not 
+		about to take any steps to resolve the issue, then it is an automatic denial. 
+
+	2. Non-Medical, so-called "Irresponsible/Immature" collections accounts. 
+
+		This case considered to be one of the worst possible cases. This sub-branch 
+		basically means that the applicant is not willing to pay his monthly bills. 
+		If the applicant does not ignore such collection accounts and has set up a 
+		payment plan to pay them off, then the applicant's application gets passed 
+		directly to a loan officer for additional inquiries and considerations. 
+		However, if the applicant is not willing to begin paying them off, then it is 
+		an automatic denial. 
+		If the applicant agrees to pay off one of his biggest collection accounts, then the 
+		case gets passed to the loan officer; however, the chance of approval is very
+		slim. 
+
+
+##Mortgage Expert 
+
+Seth Robinson, Senior Mortgage Loan Originator, Envoy Mortgage, my company seeks to provide the American dream of home ownership to all. My daily job is to call potential mortgage leads and convert them into sales. Also, maintain relationships with realtors and potential clients for future sales.
+cell-phone: (404) 518-4587		     email: robinsoncet@gmail.com
+
+
+##Simplifications and Constrains
+
+1. Considering the size of this type of expert system in production, I had no choice but to constrain my application to do only one range out of many credit score ranges. However, I chose to implement the most difficult range which goes from 450 and up to 640 score points. The applicants who fall in this range, usually have to meet a number of additional requirements, which have to be taken into consideration and thoroughly analyzed. 
+2. Due to the time constraints, I implemented only 3 sub-trees which lead to the mortgage approval decision and rate assignment. This includes: chapter 7 bankruptcy, chapter 13 bankruptcy and 30-60 day late payments with extenuating circumstances like 'family issues'. It might not seem a lot; however, my knowledge expert spent around 3 hours just on filling out the FAM rules for the project. 
+3. The system does not make a decision whether to assign a 15-year mortgage or instead go with a 30-year offer. 
+4. Considering that Credit Rating, LTV and DTI are used in each possible scenario, I decided to employ fuzzy logic and convert these three crisp input values into one overall score. This way I could decrease the number of FAM cases in each sub-tree by order of 3. For example, in chapter 7 case, instead of having an 81 case FAM, I achieved to have just 27 cases. However, I am not sure if doing so I did not lose some precision and sensitivity. 
+
+
+
+##Expert System Design
+
+
+1. To better understand the organization of the system, please refer to the flow_chart.png, which is located in the same folder with this report. During the video calls with my expert, I was making numerous notes and small flow-charts. After all information was collected, I turned everything into one flowchart on my computer. It turns out that nicely done flow charts - is on of the best tools for this type of projects. After finishing constructing the flowchart, I moved to coding and began converting everything to clips. 
+
+2. The first task of the system is to collect the most necessary information concerning the applicant's case. This information includes: the applicant's credit score, recurring monthly debt, gross monthly income, market value of the house and the amount of the down payment. As soon as this information is provided, the system calculates the DTI and LTV ratios.
+
+DTI ratio = [recurring monthly debt] / [gross monthly income] 
+
+LTV ratio = ([market value of the house] - [downpayment]) / [market value of the house] 
+
+After calculating DTI and LTV, the system uses fuzzy logic to calculate the OVERALL OUTLOOK points, which are applied to every eventual decision. I did it, in order to simplify the job of my knowledge expert, instead of doing 81 cases at each sub-branch, he only needed to fill out  27 possibilities. Diagram 2.1, 2.2, and 2.3 show how I made a range of fuzzy inputs. After conversion, the fuzzy logic does its job and produces a crisp value based on the diagram 2.4. After getting a crisp value of OVERALL OUTLOOK points, I run them again through the 'fuzzy set definition' for OUTLOOK. Doing this, I associate a crisp value with an appropriate parameter: NNNN | NNN | NN | N | A | P | PP | PPP | PPPP. I do this process in order to be able to use my crisp value later, in fuzzy logic, which decides the approval status and mortgage rate in each sub-tree.
+
+1.1 Process of calculating the OVERALL OUTLOOK points. 
+ 
