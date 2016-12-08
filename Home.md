@@ -58,10 +58,10 @@ After being able to see the big picture, we moved towards constructing a flowcha
 
 	1. Medical Collection Accounts.
 
-		Medical Collection Accounts usually appear due to often mistakes of insurance
-		companies. Due to various mix-ups, sometimes, insurance companies end 
+		Medical Collection Accounts, often, occur due to the mistakes of insurance
+		companies. Due to some corporate and technical breaches, insurance companies end 
 		up not paying their customers' medical bills. If the applicant know about their 
-		existence and taking all necessary steps to resolve the issue, then it is not 
+		existence and take all necessary steps to resolve the issue, then it is not 
 		a big deal, and usually does not introduce negative overall outlook. In such 
 		cases, the fuzzy logic needs to be incorporated and the final decision to be 
 		considered based on another information. 
