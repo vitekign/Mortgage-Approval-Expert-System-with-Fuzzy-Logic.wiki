@@ -24,61 +24,61 @@ After being able to see the big picture, we moved towards constructing a flowcha
 1. The applicant has a history of bankruptcies. 
 
 	There are two types of bankruptcies: chapter 7 and chapter 13.  		
-	Neither of them is fatal; however, more information is needed in each case. At this 
+	Neither of them is fatal; however, more information is needed to make a final decision. At this 
 	point, the applicant must answer how long ago his/her bankruptcies took place. If 
 	they occurred during the last two years, then the system automatically blocks such an	
-	application. However, if it happened more than 2 years ago, the system must employ 
-	the **fuzzy logic** and decide whether to approve or not.  
+	applicat. However, if it happened more than 2 years ago, the system must employ 
+        **fuzzy logic** and decide whether to approve or not.  
 
 2. The applicant has a history of making late payments. 
 
    1.  30-to-60-day late payments.
-	If the applicant falls into this category then he/she needs to answer how many times 
-	he/she has been late with this type of late payments. 
-	If it is more than four times, then it is an automatic denial. 
-	If he/she has been late four or fewer times, then the **fuzzy logic** needs to be 
+	If the applicant falls into this category then **he/she needs ??** to answer 
+	how many times this type of late payment has occurred.  
+	If it happened more than 4 times, then it is an automatic denial. 
+	If he/she has been late 4 or fewer times, then **fuzzy logic** needs to be 
 	employed. Also, extenuating circumstances such as family issues 
 	must be considered towards a more positive overall outlook.  
 
    2.  60-to-90-day late payments 
         This case is considered to be worse than the previous one. 
-	If the applicant has acquired more than two records of this type of 
-	negligence, then it is an automatic denial. 
-	If the applicant has only one or two records of this type of
-	negligence, then the **fuzzy logic** must be utilized. Also, 
+	If the applicant has acquired more than two records of this kind,
+        then it is an automatic denial. On the other hand, 
+	if the applicant has only 1 or 2 records of this type, 
+        then **fuzzy logic** must be utilized. Also, 
 	extenuating circumstances such as family issues must be 
-	considered towards a more positive overall outlook. 
+	taken into consideration towards a more positive overall outlook. 
 
    3.   90-and-more-day late payments 
-        If the applicant has acquired any of this type of late payments, 
-	then it means an automatic denial. 
+        If the applicant has acquired any number of such late payments, 
+	then it triggers an automatic denial. 
 
 
 3. The applicant has collection accounts. 
 
 	1. Medical Collection Accounts.
 
-		Medical Collection Accounts, often, occur due to the mistakes of insurance
+		Medical Collection Accounts, often, occur because of the mistakes made by the insurance
 		companies. Due to some corporate and technical breaches, insurance companies end 
-		up not paying their customers' medical bills. If the applicant know about their 
-		existence and take all necessary steps to resolve the issue, then it is not 
-		a big deal, and usually does not introduce negative overall outlook. In such 
-		cases, the fuzzy logic needs to be incorporated and the final decision to be 
-		considered based on another information. 
-		However, if the application does not know about their existence and is not 
+		up not paying their customers' medical bills. If the applicant has knowledge about an 
+		existent collection account and is taking all necessary steps to resolve the issue, then
+                it does not introduce negative overall outlook. In such 
+		cases, fuzzy logic needs to be incorporated and the final decision to be 
+		considered based on all of the information provided. 
+		However, if the application does not know about collection account's existence and is not 
 		about to take any steps to resolve the issue, then it is an automatic denial. 
 
-	2. Non-Medical, so-called "Irresponsible/Immature" collections accounts. 
+	2. Non-Medical, so-called "Irresponsible/Immature" collection accounts. 
 
-		This case considered to be one of the worst possible cases. This sub-branch 
-		basically means that the applicant is not willing to pay his monthly bills. 
+		This case is considered to be one of the worst possible cases. This sub-branch 
+		means that the applicant is not willing to pay the monthly bills. 
 		If the applicant does not ignore such collection accounts and has set up a 
 		payment plan to pay them off, then the applicant's application gets passed 
 		directly to a loan officer for additional inquiries and considerations. 
 		However, if the applicant is not willing to begin paying them off, then it is 
 		an automatic denial. 
-		If the applicant agrees to pay off one of his biggest collection accounts, then the 
-		case gets passed to the loan officer; however, the chance of approval is very
+		If the applicant agrees to pay off one of the biggest collection accounts, then the 
+		case gets passed to the loan officer; however, the chances of approval are very
 		slim. 
 
 
