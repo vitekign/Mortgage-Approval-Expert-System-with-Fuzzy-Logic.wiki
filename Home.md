@@ -100,15 +100,15 @@ cell-phone: (404) 518-4587		     email: robinsoncet@gmail.com
 ##Expert System Design
 
 
-1. To better understand the organization of the system, please refer to the Flow Chart. During video calls with my expert, I was making numerous notes and small flow-charts. After all information was collected, I turned everything into one flowchart. It turns out that a nicely done flow chart - is one of the best tools for this type of projects. After finishing constructing the flowchart, I moved to coding and began converting everything to clips. 
+1. To better understand the organization of the system, please refer to the Flow Chart. During multiple phone conversations with my expert, I was making numerous notes and small flow-charts. After the most important information was collected, I turned everything into one flowchart. It turns out that a nicely done flow chart can serve as one of the best tools for this type of projects. After finishing constructing the flowchart, I moved to coding and began converting everything to clips. 
 
 2. The first task of the system is to collect the most necessary information concerning the applicant's case. This information includes: the applicant's credit score, recurring monthly debt, gross monthly income, a market value of the house and the amount of the down payment. As soon as this information is provided, the system calculates the DTI and LTV ratios.
 
-DTI ratio = [recurring monthly debt] / [gross monthly income] 
+          DTI ratio = [recurring monthly debt] / [gross monthly income] 
 
-LTV ratio = ([market value of the house] - [downpayment]) / [market value of the house] 
+          LTV ratio = ([market value of the house] - [downpayment]) / [market value of the house] 
 
-After calculating DTI and LTV, the system uses fuzzy logic to calculate the OVERALL OUTLOOK points, which are applied to every eventual decision. I did it, in order to simplify the job of my knowledge expert, instead of doing 81 cases at each sub-branch, he only needed to fill out  27 possibilities. Diagram 2.1, 2.2, and 2.3 show how I made a range of fuzzy inputs. After conversion, the fuzzy logic does its job and produces a crisp value based on diagram 2.4. After getting a crisp value of OVERALL OUTLOOK points, I run them again through the 'fuzzy set definition' for OUTLOOK. Doing this, I associate a crisp value with an appropriate parameter: NNNN | NNN | NN | N | A | P | PP | PPP | PPPP. I do this process in order to be able to use my crisp value later, in fuzzy logic, which decides the approval status and mortgage rate, in each sub-tree.
+After calculating DTI and LTV, the system uses fuzzy logic to calculate the OVERALL OUTLOOK points, which are applied to every eventual decision. I did it in order to simplify the job of my knowledge expert, instead of doing 81 cases at each sub-branch, he only needed to fill out 27 possibilities. Diagram 2.1, 2.2, and 2.3 show how I made a range of fuzzy inputs. After conversion, the fuzzy logic does its job and produces a crisp value based on diagram 2.4. After getting a crisp value of OVERALL OUTLOOK points, I run them again through the 'fuzzy set definition' for OUTLOOK. Doing this, I associate a crisp value with an appropriate parameter: NNNN | NNN | NN | N | A | P | PP | PPP | PPPP. I do this process in order to be able to use my crisp value later, in fuzzy logic, which decides the approval status and mortgage rate, in each sub-tree.
 
 ##1.1 Process of calculating the OVERALL OUTLOOK points. 
 ![outlook_fuzzy](https://cloud.githubusercontent.com/assets/3220686/20918786/8d910df6-bb4d-11e6-86d7-7c7a93187567.png)
@@ -131,15 +131,15 @@ After calculating DTI and LTV, the system uses fuzzy logic to calculate the OVER
 ##1.2 The process of decision-making for bankruptcy chapter 7/13 sub-tree. 
 <img width="500" src="https://cloud.githubusercontent.com/assets/3220686/20918955/5ea76908-bb4e-11e6-9359-2c8c6f31e699.png">
 
-After a set of additional case-related questions has been asked, the system calculates the eventual mortgage rate and decides whether to approve the applicant's application or not. To utilize the fuzzy logic, the system uses OVERALL OUTLOOK points and from one to n numbers of additional fuzzy sets, from a corresponding sub-tree. For example, to make a final decision in a chapter 7 case,  the system uses OVERALL OUTLOOK points (2.4) and the fuzzy set which summarizes how long ago the last bankruptcy happened (2.5). 
-The process for calculating the bankruptcy chapter 13 case is very similar. It is also based 
-OVERALL OUTLOOKS points (2.4) and a corresponding value for the time when the last bankruptcy happened (2.5). 
+After additional case-specific questions have been asked, the system calculates the eventual mortgage rate and decides whether to approve the applicant's application or not. To utilize fuzzy logic, the system uses OVERALL OUTLOOK points and from one to n instances of additional fuzzy sets, from a corresponding sub-tree. For example, to make a final decision in a chapter-7 case,  the system uses OVERALL OUTLOOK points (2.4) and the fuzzy set which summarizes how long ago the last bankruptcy happened (2.5). 
+The process for calculating the bankruptcy chapter-13 case is very similar. It is also based on
+OVERALL OUTLOOKS points (2.4) and a corresponding value for the time when the last bankruptcy occurred (2.5). 
 
 
-##1.3 The process of decision making for 30-60 day late payments with family extenuating circumstances. 
+##1.3 The process of decision making for 30-60-day-late payments with family-related extenuating circumstances. 
 <img width="500" src="https://cloud.githubusercontent.com/assets/3220686/20918959/64d1ef74-bb4e-11e6-81ba-004c6cd40654.png">
 
-In this case the fuzzy logic is employed to calculate the final decision and mortgage rate for the case when the applicant has made a 30-60 day late credit card payments, during the time of going through some family extenuating circumstances. The frequency fuzzy set stands for the number of late payments acquired by the applicant (2.7). To make the final decision the fuzzy logic is utilized using OVERALL OUTLOOK points (2.4) and frequency fuzzy set (2.7).
+In this case, fuzzy logic is employed to calculate the final decision and mortgage rate for the case when the applicant has made a 30-60-day late credit card payments, taking into consideration family-related extenuating circumstances. The frequency fuzzy set stands for the number of late payments acquired by the applicant (2.7). To make the final decision the fuzzy logic is utilized using OVERALL OUTLOOK points (2.4) and frequency fuzzy set (2.7).
 
 ##2.7 The number of 30-60 day late credit card payments Fuzzy Set. 
 <img width="400" src="https://cloud.githubusercontent.com/assets/3220686/20918973/74d5b4b4-bb4e-11e6-9cf5-39de0594434b.png">
@@ -150,7 +150,7 @@ In this case the fuzzy logic is employed to calculate the final decision and mor
 ##2.9 Approval Fuzzy Set. 
 <img width="400" src="https://cloud.githubusercontent.com/assets/3220686/20918999/8bf672dc-bb4e-11e6-9806-f71a4065e203.png">
 
-To make the final decision the system runs all of the corresponding values through the Rate Fuzzy Set (2.8) and  Approval Fuzzy Set (2.9). After this step, the system saves two crisp values for the rate and for the approval status. For the rate, the system does not need to convert the value into something else. However, for the approval status, the system converts the crisp output into one of three cases: Approved, Human Decision or Denial, as show in Approval Fuzzy Set (2.9). 
+To make the final decision the system runs all of the corresponding values through the Rate Fuzzy Set (2.8) and Approval Fuzzy Set (2.9). After this step, the system saves two crisp values for the rate and for the approval status. For the rate, the system does not need to convert the value into another type. However, for the approval status, the system converts the crisp output into one of three cases: Approved, Human Decision or Denial, as shown in Approval Fuzzy Set (2.9). 
 
 If the application is approved, the system congratulates the applicant and informs about a corresponding mortgage rate. 
 
