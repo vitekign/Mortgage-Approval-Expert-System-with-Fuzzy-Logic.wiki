@@ -33,10 +33,10 @@ After being able to see the big picture, we moved towards constructing a flowcha
 2. The applicant has a history of making late payments. 
 
    1.  30-to-60-day late payments.
-	If the applicant falls into this category then **he/she needs ??** to answer 
+	If the applicant falls into this category then the client needs to answer 
 	how many times this type of late payment has occurred.  
 	If it happened more than 4 times, then it is an automatic denial. 
-	If he/she has been late 4 or fewer times, then **fuzzy logic** needs to be 
+	If the applicant has been late 4 or fewer times, then **fuzzy logic** needs to be 
 	employed. Also, extenuating circumstances such as family issues 
 	must be considered towards a more positive overall outlook.  
 
@@ -84,7 +84,8 @@ After being able to see the big picture, we moved towards constructing a flowcha
 
 ##Mortgage Expert 
 
-Seth Robinson, Senior Mortgage Loan Originator, Envoy Mortgage, my company seeks to provide the American dream of home ownership to all. My daily job is to call potential mortgage leads and convert them into sales. Also, maintain relationships with realtors and potential clients for future sales.
+Seth Robinson, at the time worked as a Senior Mortgage Loan Originator, Envoy Mortgage.
+His daily job was to call potential mortgage leads and convert them into sales. Also, maintained relationships with realtors and potential clients for future sales.
 cell-phone: (404) 518-4587		     email: robinsoncet@gmail.com
 
 
