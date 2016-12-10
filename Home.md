@@ -86,7 +86,8 @@ After being able to see the big picture, we moved towards constructing a flowcha
 
 Seth Robinson, at the time worked as a Senior Mortgage Loan Originator, Envoy Mortgage.
 His daily job was to call potential mortgage leads and convert them into sales. Also, maintained relationships with realtors and potential clients for future sales.
-cell-phone: (404) 518-4587		     email: robinsoncet@gmail.com
+
+cell-phone: (404) 518-4587                      email: robinsoncet@gmail.com
 
 
 ##Simplifications and Constrains
@@ -130,7 +131,7 @@ After calculating DTI and LTV, the system uses fuzzy logic to calculate the OVER
 <img width="400" src="https://cloud.githubusercontent.com/assets/3220686/20918934/4d4a13e0-bb4e-11e6-97ce-1c19d52c21d1.png">
 
 ##1.2 The process of decision-making for bankruptcy chapter 7/13 sub-tree. 
-<img width="500" src="https://cloud.githubusercontent.com/assets/3220686/20918955/5ea76908-bb4e-11e6-9359-2c8c6f31e699.png">
+<img width="400" src="https://cloud.githubusercontent.com/assets/3220686/20918955/5ea76908-bb4e-11e6-9359-2c8c6f31e699.png">
 
 After additional case-specific questions have been asked, the system calculates the eventual mortgage rate and decides whether to approve the applicant's application or not. To utilize fuzzy logic, the system uses OVERALL OUTLOOK points and from one to n instances of additional fuzzy sets, from a corresponding sub-tree. For example, to make a final decision in a chapter-7 case,  the system uses OVERALL OUTLOOK points (2.4) and the fuzzy set which summarizes how long ago the last bankruptcy happened (2.5). 
 The process for calculating the bankruptcy chapter-13 case is very similar. It is also based on
@@ -138,7 +139,7 @@ OVERALL OUTLOOKS points (2.4) and a corresponding value for the time when the la
 
 
 ##1.3 The process of decision making for 30-60-day-late payments with family-related extenuating circumstances. 
-<img width="500" src="https://cloud.githubusercontent.com/assets/3220686/20918959/64d1ef74-bb4e-11e6-81ba-004c6cd40654.png">
+<img width="400" src="https://cloud.githubusercontent.com/assets/3220686/20918959/64d1ef74-bb4e-11e6-81ba-004c6cd40654.png">
 
 In this case, fuzzy logic is employed to calculate the final decision and mortgage rate for the case when the applicant has made a 30-60-day late credit card payments, taking into consideration family-related extenuating circumstances. The frequency fuzzy set stands for the number of late payments acquired by the applicant (2.7). To make the final decision the fuzzy logic is utilized using OVERALL OUTLOOK points (2.4) and frequency fuzzy set (2.7).
 
